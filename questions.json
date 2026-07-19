@@ -1,0 +1,786 @@
+[
+  {
+    "q": 1,
+    "text": "What is the historical background and aim of the GDPR?",
+    "answer": "GDPR was adopted in 2016 and applies since 25 May 2018. It replaced Directive 95/46/EC to harmonize EU data protection law, protect the fundamental rights and freedoms of natural persons, and support the free movement of personal data within the EU. Its roots include the UDHR, ECHR, OECD privacy guidelines, and Convention 108.",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 2,
+    "text": "What is personal data?",
+    "answer": "Personal data is any information relating to an identified or identifiable natural person. A person may be identified directly or indirectly, for example through a name, number, location data, online identifier, or factors linked to physical, genetic, mental, economic, cultural, or social identity. The concept is broad.",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 3,
+    "text": "What is the difference between anonymization and pseudonymization?",
+    "answer": "Anonymization removes the link with a person so completely that re-identification is no longer possible. Truly anonymous data is not personal data and GDPR does not apply to its later use. Pseudonymization only replaces identifiers, for example name → code, but re-identification is still possible with extra information, such as a key. Therefore, pseudonymized data remains personal data. Also, making data anonymous or pseudonymous is itself a processing activity, so GDPR applies while doing it",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 4,
+    "text": "What is the territorial scope of GDPR?",
+    "answer": "GDPR applies mainly on two bases: establishment and targeting. It applies when a controller or processor is established in the EU, even if processing happens outside the EU; and also when a non-EU entity offers goods/services to people in the EU or monitors their behavior in the EU.",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 5,
+    "text": "What is the material scope of GDPR and its main exclusions?",
+    "answer": "GDPR applies to automated processing of personal data and to manual processing if the data is in or intended for a filing system. Main exclusions include purely personal/household activities, national security, and criminal-law processing covered by a separate EU instrument. No processing means no GDPR application.",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 6,
+    "text": "What counts as processing?",
+    "answer": "Processing means any operation performed on personal data, whether automated or not. Examples: collection, recording, organization, structuring, storage, adaptation, retrieval, consultation, use, disclosure, dissemination, alignment, combination, restriction, erasure, and destruction. Pseudonymization and anonymization are themselves processing operations.",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 7,
+    "text": "Who is protected by GDPR?",
+    "answer": "GDPR protects natural persons as data subjects. It applies to controllers and processors of any size or type, including companies and public bodies, when they process personal data of natural persons. It does not mainly protect legal persons as such.",
+    "topic": "GDPR: Scope, Background and Core Concepts",
+    "author": "AS"
+  },
+  {
+    "q": 8,
+    "text": "What are the lawful bases for processing under Article 6?",
+    "answer": "There are six lawful bases: consent, contract, legal obligation, vital interests, public interest/exercise of official authority, and legitimate interests. At least one must apply for each processing activity. The list is exhaustive.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 9,
+    "text": "Explain consent as a lawful basis.",
+    "answer": "Consent must be freely given, specific, informed, and unambiguous. It requires a clear affirmative act; silence or pre-ticked boxes do not work. It must be as easy to withdraw as to give, and the controller must be able to prove it. Consent should not be bundled with unnecessary conditions.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 10,
+    "text": "Explain contract as a lawful basis.",
+    "answer": "Contract applies when processing is objectively necessary to perform a contract with the data subject or to take pre-contractual steps at the data subject’s request. It is interpreted strictly: useful or convenient processing is not enough. The fact that processing is written in a contract does not automatically make it necessary.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 11,
+    "text": "Explain legal obligation as a lawful basis.",
+    "answer": "This basis applies when processing is necessary to comply with a mandatory legal obligation imposed by EU law or Member State law. Examples include tax, social security, anti-money-laundering, or reporting duties. A mere business preference is not enough.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 12,
+    "text": "Explain legitimate interests as a lawful basis.",
+    "answer": "Processing may be lawful if it is necessary for a real and lawful legitimate interest of the controller or a third party, unless overridden by the data subject’s interests, rights, and freedoms. It requires a case-by-case balancing test, often called legitimate interest assessment. Public authorities cannot rely on it when performing their public tasks.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 13,
+    "text": "Explain vital interests as a lawful basis.",
+    "answer": "Vital interests can justify processing when it is necessary to protect someone’s life or essential physical interests. It may concern the data subject or another natural person. Typical cases are medical emergencies, disasters, or situations where urgent processing is needed and another lawful basis cannot reasonably be used. It is a narrow basis, not for ordinary business purposes. It should not be used when other lawfull basis available.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 14,
+    "text": "Explain public interest / official authority as a lawful basis.",
+    "answer": "This basis applies where processing is necessary for a task carried out in the public interest or in the exercise of official authority vested in the controller. It must rest on EU or Member State law, which normally defines the purpose and conditions more precisely.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 15,
+    "text": "What are the special categories of data?",
+    "answer": "Article 9 special categories are: racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic data, biometric data used for unique identification, health data, and data about sex life or sexual orientation. They get extra protection and are in principle prohibited.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 16,
+    "text": "When is the prohibition on processing special categories lifted?",
+    "answer": "You need both a normal Article 6 lawful basis and one Article 9(2) exception. Main exceptions include explicit consent, employment/social security law, vital interests, data manifestly made public by the data subject, legal claims, substantial public interest, health/social care, public health, and research/statistics with safeguards.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 17,
+    "text": "What about criminal-conviction and offence data?",
+    "answer": "Article 10 data is not listed among Article 9 special categories, but it is separately restricted. Processing of criminal convictions, offences, and related security measures must be under official authority or specifically authorized by EU or Member State law with appropriate safeguards.",
+    "topic": "GDPR: Lawful Bases and Special-Category Data",
+    "author": "AS"
+  },
+  {
+    "q": 18,
+    "text": "Who is a controller?",
+    "answer": "A controller is the person or body that alone or jointly determines the purposes and means of processing. In practice, ask who decided why the data is processed, what data is collected, from whom, and under which rules. Controllers bear primary GDPR responsibility and must demonstrate compliance.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 19,
+    "text": "Who is a processor?",
+    "answer": "A processor processes personal data on behalf of a controller. It follows the controller’s documented instructions and does not decide the purposes of processing. If it goes beyond instructions and decides purposes/means itself, it can be treated as a controller for that processing.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 20,
+    "text": "Who are joint controllers?",
+    "answer": "Joint controllers are two or more controllers that jointly determine the purposes and means of processing. They must transparently allocate responsibilities, especially for information duties and data-subject rights, usually by an arrangement. However, the data subject may still act against each joint controller.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 21,
+    "text": "What are the main obligations of a controller?",
+    "answer": "The controller is mainly responsible for GDPR compliance. It must process data lawfully, respect GDPR principles, and be able to prove compliance. Main obligations include: choosing a lawful basis, informing data subjects, handling their rights, keeping records when required, using secure processing, applying privacy by design/default, choosing reliable processors and signing data processing agreements, carrying out DPIA and appointing a DPO when required, cooperating with the DPA, and notifying data breaches when necessary.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 22,
+    "text": "What are the main obligations of a processor?",
+    "answer": "A processor processes personal data on behalf of the controller and must follow the controller’s instructions. It must keep records of processing activities when required, ensure appropriate security, notify the controller without undue delay in case of data breach, appoint and involve a DPO when necessary, and assist the controller in fulfilling GDPR duties. Processing must be regulated by a data processing agreement. If the processor acts outside the controller’s instructions, it may be treated as a controller for that processing.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 23,
+    "text": "What is a data processing agreement?",
+    "answer": "A data processing agreement is the legally binding contract between controller and processor under Article 28. It must define subject matter, duration, nature, purpose, data types, categories of data subjects, and the parties’ rights and duties. It is required whenever a processor acts on behalf of a controller.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 24,
+    "text": "What are records of processing activities?",
+    "answer": "Controllers must keep records of their processing activities, and processors must keep records of processing done on behalf of controllers, subject to Article 30 rules and exemptions. Records must be in writing, including electronic form, and available to the supervisory authority on request.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 25,
+    "text": "What are privacy by design and privacy by default?",
+    "answer": "Privacy by design means building data protection into systems and processes from the start. Privacy by default means the standard settings must already protect users, collecting and using only the personal data necessary for the purpose.\n",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 26,
+    "text": "State and explain the seven GDPR principles.",
+    "answer": "They are: lawfulness, fairness and transparency; purpose limitation; data minimization; accuracy; storage limitation; integrity and confidentiality; accountability. Accountability is special because the controller must not only comply, but also be able to prove compliance.",
+    "topic": "GDPR: Roles, Agreements and Accountability",
+    "author": "AS"
+  },
+  {
+    "q": 27,
+    "text": "List and explain the main rights of the data subject.",
+    "answer": "Core rights are: to be informed, access, rectification, erasure, restriction, data portability, objection, and not to be subject to a decision based solely on automated processing. These rights keep the data subject in control and force the controller to justify, explain, correct, stop, move, or delete processing when conditions are met.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 28,
+    "text": "What is the right to be informed?",
+    "answer": "The controller must tell the data subject, in clear and simple language, who processes the data, why, how long, with whom it is shared, what rights exist, and how the data is protected. If data is collected from the person, information is given at collection; if obtained elsewhere, normally within one month.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 29,
+    "text": "What is the right of access?",
+    "answer": "The right of access means the data subject can ask the controller whether their personal data is being processed. If yes, the controller must provide a copy of the data and key information about the processing, such as purposes, categories of data, recipients, storage period, source of the data, rights available, complaint right, automated decision-making, and safeguards for transfers outside the EU. The first copy is normally free of charge.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 30,
+    "text": "What are rectification, erasure, restriction, portability, and objection?",
+    "answer": "Rectification corrects wrong or incomplete data. Erasure deletes data when GDPR conditions apply. Restriction stops use without deleting data. Portability gives the person a structured digital copy of their data. Objection lets the person oppose processing, especially for legitimate interest, public interest, or direct marketing.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 31,
+    "text": "What is the right not to be subject to solely automated decisions?",
+    "answer": "A person has the right not to be subject to a decision based solely on automated processing, including profiling, if it produces legal or similarly significant effects. Exceptions exist for contract necessity, legal authorization, or explicit consent, but suitable safeguards are then required, including human intervention and the possibility to contest the decision.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 32,
+    "text": "What are the controller’s compliance steps from the slides?",
+    "answer": "Controller compliance steps: publish privacy/cookie policies, update forms and emails, set ICT security, keep processing records, train staff, adapt job postings, update supplier/client contracts, prepare breach response, prepare rights-request handling, check DPO need, and do DPIA for high-risk processing.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 33,
+    "text": "What is a DPIA?",
+    "answer": "A Data Protection Impact Assessment is a prior risk assessment by the controller for processing likely to result in high risk to rights and freedoms. It describes the processing and purposes, assesses necessity and proportionality, evaluates risks, identifies safeguards, and records outcomes. If residual high risk remains, prior consultation with the DPA is needed.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 34,
+    "text": "Who is the DPO?",
+    "answer": "The Data Protection Officer is the expert who informs and advises, monitors compliance, supports DPIAs, cooperates with the supervisory authority, and acts as contact point for both the authority and data subjects. A DPO must be designated in certain cases, especially public bodies, large-scale monitoring, or large-scale processing of special-category/criminal data.",
+    "topic": "GDPR: Data Subject Rights and Compliance Tools",
+    "author": "AS"
+  },
+  {
+    "q": 35,
+    "text": "What are the basic rules for international data transfers?",
+    "answer": "Chapter V applies to transfers of personal data to third countries or international organizations. Transfers are allowed mainly through: adequacy decisions, appropriate safeguards such as SCCs/BCRs, or Article 49 derogations for specific situations. General GDPR compliance still applies even when a transfer tool exists.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 36,
+    "text": "Explain adequacy, safeguards, and derogations.",
+    "answer": "Adequacy means the Commission has decided that a third country offers essentially adequate protection. If no adequacy decision exists, a controller may use safeguards such as SCCs, BCRs, approved codes, certification, or authorized clauses/arrangements. If neither exists, narrow derogations may apply, such as explicit consent, contract necessity, public interest, legal claims, vital interests, or public registers.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 37,
+    "text": "What is a personal data breach?",
+    "answer": "A personal data breach is a security breach leading to accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to personal data. The classic categories are confidentiality breach, availability breach, and integrity breach. It can happen by accident or unlawfully.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 38,
+    "text": "When must the DPA be notified of a breach?",
+    "answer": "The controller must notify the competent supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of the breach, unless the breach is unlikely to result in a risk to rights and freedoms. Delay must be justified, phased notifications are allowed, and all breaches must be documented.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 39,
+    "text": "What must be included in the DPA breach notification?",
+    "answer": "At minimum: the nature of the breach, categories and approximate number of data subjects and records involved, contact details of the DPO or contact point, likely consequences, and measures taken or proposed to address and mitigate the breach. Processors must notify controllers without undue delay.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 40,
+    "text": "When must the data subject be informed of a breach?",
+    "answer": "If the breach is likely to result in a high risk to rights and freedoms, the controller must inform the affected data subjects without undue delay in clear and plain language. Communication may be avoided if strong protection measures like encryption made data unintelligible, later measures removed the high risk, or individual notice would be disproportionate and equivalent public notice is used.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 41,
+    "text": "What are the main consequences of GDPR non-compliance?",
+    "answer": "Typical consequences are complaints by data subjects, administrative audits, orders and administrative fines, possible national criminal consequences, exclusion from tenders or regulated clients, negative publicity, and greater exposure to data loss or breaches. The highest fine tier can reach €20 million or 4% of worldwide annual turnover.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 42,
+    "text": "What is a supervisory authority and what are its purpose and powers?",
+    "answer": "Each Member State must have one or more independent supervisory authorities. Their purpose is to monitor GDPR application, protect rights and freedoms, and facilitate free data flows. Their powers are investigative, corrective, and advisory: audits, warnings, reprimands, orders, bans, erasure/rectification orders, fines, approval powers, and suspension of third-country data flows.",
+    "topic": "GDPR: Transfers, Breaches and Enforcement",
+    "author": "AS"
+  },
+  {
+    "q": 43,
+    "text": "What is the EDPS and what does it do?",
+    "answer": "The European Data Protection Supervisor is the independent authority supervising data protection within EU institutions, bodies, offices, and agencies. It also advises EU policymakers and cooperates with national DPAs and the EDPB. Think: national DPAs supervise Member State actors; EDPS supervises EU institutions.",
+    "topic": "GDPR: EU Bodies and Exam Traps",
+    "author": "AS"
+  },
+  {
+    "q": 44,
+    "text": "What was the Article 29 Working Party?",
+    "answer": "The Article 29 Working Party was the EU-level data protection body under Directive 95/46/EC. It issued opinions, guidelines, and recommendations, but it was advisory only and had no real enforcement or binding decision power. It was replaced by the EDPB under the GDPR.",
+    "topic": "GDPR: EU Bodies and Exam Traps",
+    "author": "AS"
+  },
+  {
+    "q": 45,
+    "text": "What is the EDPB and what does it do?",
+    "answer": "The European Data Protection Board is the EU body created by the GDPR to ensure consistent application across the Union. It issues guidelines, recommendations, and best practices, resolves disputes between DPAs in cross-border cases, and can issue binding decisions. Unlike WP29, it has real institutional and enforcement significance.",
+    "topic": "GDPR: EU Bodies and Exam Traps",
+    "author": "AS"
+  },
+  {
+    "q": 46,
+    "text": "What is the right to lodge a complaint and the right to compensation?",
+    "answer": "Any data subject may lodge a complaint with a supervisory authority, without prejudice to judicial remedies. Any person who suffered material or non-material damage due to a GDPR infringement may claim compensation from the controller or processor under Article 82, subject to the allocation of liability rules.",
+    "topic": "GDPR: EU Bodies and Exam Traps",
+    "author": "AS"
+  },
+  {
+    "q": 47,
+    "text": "What is consequentialism?",
+    "answer": "Consequentialism judges whether an action is morally right or wrong mainly by examining its outcomes. An action is considered better when it produces better overall consequences.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 48,
+    "text": "What is deontology?",
+    "answer": "Deontology judges actions according to duties, rights, and moral rules, regardless of their consequences. For example, violating a person’s fundamental rights may be wrong even if it creates some benefit.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 49,
+    "text": "What is virtue ethics?",
+    "answer": "Virtue ethics focuses on the character of the person or group making a decision. It asks which virtues, such as honesty, courage, fairness, and wisdom, a good person should demonstrate.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 50,
+    "text": "What is Automated Decision-Making, or ADM?",
+    "answer": "ADM is a system that automates decisions through choices, classifications, or predictions.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 51,
+    "text": "What are the three main types of inference?",
+    "answer": "Deductive inference: If the premises are true, the conclusion must be true.\nInductive inference: It generalizes from examples or statistical observations, so its conclusion is probable but not certain. Machine learning is mainly inductive.\nAbductive inference: It selects the most plausible or best explanation for an observation. Its conclusion can later be revised.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 52,
+    "text": "What is the state of the world, and how does bias flow through the machine-learning cycle?",
+    "answer": "The machine-learning cycle is: state of the world → measurement → data → learning → model → action → individuals → feedback → new state of the world. It can also be described through four spaces:",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 53,
+    "text": "What is Goodhart’s law?",
+    "answer": "When a measure becomes a target, it ceases to be a good measure",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 54,
+    "text": "What is Campbell’s law?",
+    "answer": "he more a quantitative indicator is used for important social decisions, the more it becomes subject to manipulation and the more it may distort the process it was intended to measure.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 55,
+    "text": "What is Simpson’s paradox?",
+    "answer": "Simpson’s paradox occurs when a trend seen inside separate groups disappears or reverses when the groups are combined.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 56,
+    "text": "What is bias in a software system?",
+    "answer": "Software bias occurs when a system systematically and unfairly disadvantages certain people or groups, such as by denying an opportunity or assigning an undesirable outcome on unreasonable or inappropriate grounds.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 57,
+    "text": "What is historical bias?",
+    "answer": "Historical bias exists when real-world data reflect existing social inequalities or discrimination.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+  "q": 58,
+  "text": "What is measurement bias?",
+  "answer": "Measurement bias occurs when the designer/programmer measures the target using an imperfect proxy, often because of an implicit mental model or subjective feature choice. The proxy may not faithfully represent the real quality we care about and may depend on protected or sensitive attributes.",
+  "topic": "Ethics and additional theory",
+  "author": "AS"
+  },
+  {
+    "q": 59,
+    "text": "What is representation bias?",
+    "answer": "Representation bias occurs when the collected data do not adequately represent the target population.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 60,
+    "text": "What is omitted-variable bias?",
+    "answer": "Omitted-variable bias occurs when an important variable affecting the target is missing from the data.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 61,
+    "text": "What is deployment bias?",
+    "answer": "Deployment bias arises when model predictions are used in a decision-making process that creates harmful downstream consequences. The problem may come from how decision-makers interpret or act on the prediction, rather than from the prediction alone.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+  "q": 62,
+  "text": "What is aggregation bias?",
+  "answer": "Aggregation bias happens when one model is used for different groups, even though those groups have different relations between features and outcomes.",
+  "topic": "Ethics and additional theory",
+  "author": "AS"
+},
+  {
+    "q": 63,
+    "text": "What is learning bias?",
+    "answer": "Learning bias occurs when model-design choices, such as the objective function, algorithm, loss function, or threshold, work better for some groups than for others.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+  "q": 64,
+  "text": "What is evaluation bias?",
+  "answer": "Evaluation bias occurs when test data or performance metrics do not reflect the real population and application context where the model will be used.",
+  "topic": "Ethics and additional theory",
+  "author": "AS"
+},
+  {
+    "q": 65,
+    "text": "What are the main statistical fairness criteria?",
+    "answer": "The three main criteria are independence, separation, and sufficiency. They examine different relationships among the prediction R, true outcome Y, and protected attribute A. They represent different ideas of fairness and may conflict with one another.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 66,
+    "text": "What is the independence fairness criterion?",
+    "answer": "ndependence requires the prediction to be statistically independent of the protected attributeP(R=1∣A=a)=P(R=1∣A=b)",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 67,
+    "text": "What is the separation fairness criterion?",
+    "answer": "Separation requires predictions to be independent of the protected attribute after conditioning on the true outcome:\nP(R=1∣Y=1,A=a)=P(R=1∣Y=1,A=b)\nP(R=1∣Y=0,A=a)=P(R=1∣Y=0,A=b)",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 68,
+    "text": "What is the sufficiency fairness criterion?",
+    "answer": "Sufficiency requires the true outcome to be independent of the protected attribute after conditioning on the prediction:\nP(Y=1∣R=1,A=a)=P(Y=1∣R=1,A=b)\nP(Y=1∣R=0,A=a)=P(Y=1∣R=0,A=b)",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 69,
+    "text": "What is Fairness Qualitative Assessment, or FQA?",
+    "answer": "FQA is a structured method for identifying fairness problems during system design, deployment, or evaluation. It asks four questions:\nWhat problems could result from incorrect system operations?\nWhich direct and indirect stakeholders could be harmed, and how?\nWhich values or social interests are at stake?\nHow can the conflict between those values be resolved fairly?",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 70,
+    "text": "What is GDPR Article 5 about?",
+    "answer": "Article 5 establishes the main 7 data-processing principles:",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 71,
+    "text": "What is GDPR Article 2 about?",
+    "answer": "Article 2 defines the material scope of the GDPR. It applies to automated personal-data processing and to structured manual filing systems.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 72,
+    "text": "What is GDPR Article 3 about?",
+    "answer": "Article 3 defines the territorial scope.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 73,
+    "text": "What is GDPR Article 4 about?",
+    "answer": "Article 4 provides the main definitions used by the GDPR, including personal data, processing, data subject, controller, processor, consent, profiling, pseudonymisation, recipient, and personal-data breach.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 74,
+    "text": "What is GDPR Article 6 about?",
+    "answer": "Article 6 defines the six lawful bases for processing ordinary personal data: consent, contract, legal obligation, vital interests, public interest or official authority, and legitimate interests.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 75,
+    "text": "What is GDPR Article 7 about?",
+    "answer": "Article 7 defines the conditions for valid consent.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 76,
+    "text": "What is GDPR Article 9 about?",
+    "answer": "Article 9 generally prohibits processing special categories of data",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 77,
+    "text": "What is GDPR Article 10 about?",
+    "answer": "Article 10 regulates data concerning criminal convictions and offences.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 78,
+    "text": "What is GDPR Article 24 about?",
+    "answer": "Article 24 establishes the controller’s responsibility and accountability.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 79,
+    "text": "What is GDPR Article 26 about?",
+    "answer": "Article 26 concerns joint controllers, meaning two or more entities that jointly determine the purposes and means of processing.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 80,
+    "text": "What is GDPR Article 28 about?",
+    "answer": "Article 28 regulates processors. A controller may use only processors that provide sufficient guarantees, and the relationship must be governed by a Data Processing Agreement",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 81,
+    "text": "What is GDPR Article 29 about?",
+    "answer": "Article 29 states that a processor or any person acting under the authority of a controller or processor may process personal data only according to the controller’s instructions,",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+  "q": 82,
+  "text": "What is GDPR Article 32 about?",
+  "answer": "Article 32 concerns security of processing. Controllers and processors must use appropriate technical and organisational measures, based on the risk, such as encryption, pseudonymisation, confidentiality, integrity, availability, restoration of data, and regular testing.",
+  "topic": "Ethics and additional theory",
+  "author": "AS"
+},
+  {
+    "q": 83,
+    "text": "What is GDPR Article 35 about?",
+    "answer": "Article 35 requires a Data Protection Impact Assessment before processing that is likely to create a high risk.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 84,
+    "text": "What is GDPR Article 44 about?",
+    "answer": "Article 44 establishes the general rule for international transfers.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 85,
+    "text": "What is GDPR Article 33 about?",
+    "answer": "Article 33 requires the controller to notify the competent supervisory authority of a personal data breach without undue delay and, where feasible, within 72 hours, unless the breach is unlikely to create risk for individuals’ rights and freedoms.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 86,
+    "text": "What is GDPR Article 34 about?",
+    "answer": "Article 34 requires the controller to inform affected data subjects without undue delay if a personal data breach is likely to create high risk for their rights and freedoms. The notice must be clear and explain the breach, consequences, contact point, and mitigation measures.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 87,
+    "text": "What is GDPR Article 45 about?",
+    "answer": "Article 45 allows transfers based on an adequacy decision.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 88,
+    "text": "What is GDPR Article 46 about?",
+    "answer": "Article 46 allows transfers without an adequacy decision when appropriate safeguards and enforceable data-subject rights exist. It includes contractual clauses",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 89,
+    "text": "What is GDPR Article 47 about?",
+    "answer": "Article 47 regulates Binding Corporate Rules. BCRs are legally binding internal data-protection rules used by multinational groups for transfers between group members outside the EU.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 90,
+    "text": "What is GDPR Article 49 about?",
+    "answer": "Article 49 provides exceptional derogations when there is no adequacy decision or appropriate safeguard.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 91,
+    "text": "What is GDPR Article 63 about?",
+    "answer": "Article 63 establishes the consistency mechanism. EU supervisory authorities, the European Data Protection Board, and the European Commission must cooperate to ensure that the GDPR is applied consistently throughout the European Union.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 92,
+    "text": "Who were the Luddites?",
+    "answer": "The Luddites were early nineteenth-century English textile workers who resisted machines that threatened their employment, wages, and survival in the absence of labour protections. They were not simply people who hated technology.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 93,
+    "text": "What is a Bulletin Board System, or BBS?",
+    "answer": "A BBS was an early online service where users could post messages and files. It created legal questions about whether operators should be treated as publishers responsible for user content or as distributors with limited responsibility. Unclear liability initially discouraged content moderation.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 94,
+    "text": "What is an EU directive?",
+    "answer": "A directive sets objectives that EU member states must achieve, but each state must transpose it into national law. States have some flexibility regarding the form and methods of implementation.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 95,
+    "text": "What is an EU regulation or “Act”?",
+    "answer": "An EU regulation is directly applicable and legally binding in every member state without national transposition. “Act,” as in the AI Act or Digital Services Act, is normally a political name rather than a separate type of EU legal instrument; many such Acts are regulations",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 96,
+    "text": "What is the “Law of the Horse” debate?",
+    "answer": "The Law of the Horse debate asks whether new technologies such as the internet need an entirely separate field of law or whether existing legal principles can be adapted.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 97,
+    "text": "What is law by design?",
+    "answer": "Law by design means embedding legal requirements directly into a technology or system so that violations are prevented or made difficult. Examples include mandatory password rules",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 98,
+    "text": "What is the risk-based approach?",
+    "answer": "he risk-based approach identifies the likelihood and severity of possible harms and requires safeguards proportionate to those risks.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 99,
+    "text": "How is insurance used in risk management?",
+    "answer": "Insurance transfers part of a company’s financial risk to an insurer in exchange for predictable premiums. Risk is pooled among many insured parties, while reinsurance protects insurers from catastrophic losses. In extreme cases, the state may act as the insurer of last resort.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 100,
+    "text": "What is regulation without legislation?",
+    "answer": "Regulation without legislation means influencing companies without passing a new binding law. Governments may use political pressure",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 101,
+    "text": "What is ethics washing?",
+    "answer": "Ethics washing occurs when an organisation publicly promotes ethical principles, committees, or codes mainly to improve its image or avoid regulation, while making little meaningful change to its products, business model, or accountability mechanisms.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 102,
+    "text": "What is ethics shopping?",
+    "answer": "Ethics shopping occurs when an organisation selects whichever ethical principles are most convenient for its business interests.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 103,
+    "text": "What is Kranzberg’s first law?",
+    "answer": "ranzberg’s first law states: Technology is neither good nor bad; nor is it neutral.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 104,
+    "text": "What is the history of the concept of technology?",
+    "answer": "The concept originates from the Greek technē, meaning practical or intellectual skill, which the Romans translated as ars. Aristotle distinguished technē from epistēmē, or knowledge pursued for its own sake.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 105,
+    "text": "What are Europe’s main technological gaps?",
+    "answer": "According to the course, Europe is structurally dependent in areas such as advanced microprocessors, operating systems, cloud and data-centre infrastructure, and submarine communication cables.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 106,
+    "text": "What is the Digital Services Act?",
+    "answer": "The Digital Services Act is an EU regulation governing online intermediaries and platforms. It introduces duties concerning illegal content, transparency, advertising, recommender systems, risk assessment, and accountability. Very large platforms have additional obligations, including facilitating access to data for qualified researchers.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 107,
+    "text": "What was the Office of Technology Assessment?",
+    "answer": "The Office of Technology Assessment was a U.S. congressional body operating from 1972 to 1995. It gave lawmakers independent scientific and technical analysis of the social, economic, and environmental consequences of emerging technologies.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 108,
+    "text": "Who was Jacques Ellul?",
+    "answer": "Jacques Ellul was a French philosopher and sociologist who critically studied technology, propaganda, and human agency. His framework of 76 questions asks how a technology affects the environment, communities, human perception, power, ownership, inequality, repairability, and personal autonomy.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 109,
+    "text": "What is the difference between copyright and a patent?",
+    "answer": "Copyright automatically protects the particular expression of a work, such as text, music, film, or source code, but not the underlying idea. It generally lasts for the author’s lifetime plus 70 years. A patent protects a novel and inventive technical solution, requires formal examination and public disclosure, and normally lasts 20 years. Copyright became the main protection for software, although software patents remain controversial.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 110,
+    "text": "Who is Richard Stallman, and what are GNU, GPL, UNIX, free software, and open source?",
+    "answer": "Richard Stallman launched the Free Software Movement and the GNU Project after software and UNIX became increasingly proprietary. GNU aimed to create a free, Unix-compatible operating system. Stallman defined four freedoms: to run, study, redistribute, and improve software. The GNU General Public License uses copyleft, requiring redistributed derivative works to preserve the same freedoms and provide source code. GNU tools were later combined with the Linux kernel to create GNU/Linux systems. The Open Source movement emphasises practical benefits such as code quality, while Stallman’s Free Software movement emphasises user freedom and ethics.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 111,
+    "text": "What is Creative Commons?",
+    "answer": "Creative Commons is a set of standard copyright licences that allows creators to specify how others may reuse, share, or modify their work. Its main elements are BY for attribution, NC for non-commercial use, ND for no derivatives, and SA for share alike. It replaces “all rights reserved” with a flexible “some rights reserved” approach.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  },
+  {
+    "q": 112,
+    "text": "What is discrimination according to Article 21 of the EU Charter of Fundamental Rights? List the protected attributes.",
+    "answer": "According to Article 21, discrimination means treating someone unfairly based on protected characteristics. Discrimination is prohibited on grounds such as sex, race, colour, ethnic or social origin, genetic features, language, religion or belief, political or other opinion, membership of a national minority, property, birth, disability, age, sexual orientation, and nationality.",
+    "topic": "Ethics and additional theory",
+    "author": "AS"
+  }
+]
